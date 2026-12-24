@@ -3,8 +3,20 @@
   "displayName": "BleepLore",
   "version": "1.0.2",
   "description": "Swaps curse words for brunch words, emojis, food puns or King James verses. On screen in Claude Code; on request in Claude chat.",
-  "author": { "name": "BrunchLore", "email": "hello@brunchlore.com", "url": "https://brunchlore.com/bleeplore/" },
+  "author": {
+    "name": "BrunchLore",
+    "email": "hello@brunchlore.com",
+    "url": "https://brunchlore.com/bleeplore/"
+  },
   "homepage": "https://brunchlore.com/bleeplore/",
   "license": "SEE LICENSE IN LICENSE",
-  "keywords": ["profanity filter", "clean language", "family friendly", "brunch"]
+  "keywords": [
+    "profanity filter",
+    "clean language",
+    "family friendly",
+    "brunch"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://brunchlore.com/privacy/#bleeplore",
+  "supportUrl": "https://brunchlore.com/bleeplore/support/"
 }
