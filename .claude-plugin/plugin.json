@@ -1,8 +1,8 @@
 {
   "name": "bleeplore",
   "displayName": "BleepLore",
-  "version": "1.0.3",
-  "description": "Ask Claude to swap curse words for brunch words, food puns, emojis or King James verses.",
+  "version": "1.0.4",
+  "description": "Swap curse words for brunch words, food puns, emojis or King James verses. Turn it on once and it stays on for that conversation.",
   "author": {
     "name": "BrunchLore",
     "email": "hello@brunchlore.com",

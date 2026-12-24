@@ -14,6 +14,15 @@ Say what you want in your own words, with the text you want cleaned up:
 
 You can also pick **make-it-brunchy** from the / menu and add your text after it.
 
+## Turn it on once
+
+Pick **make-it-brunchy** without adding any text, or say "bleeplore on". Claude cleans your last message, and brunchy mode stays on for the rest of that conversation:
+
+- When a message of yours has a curse word, Claude opens with a clean copy, then answers you.
+- Claude keeps its own replies clean and a little brunchy.
+
+To stop, say "bleeplore off". A new conversation starts with it off.
+
 ## Pick a style
 
 - **Brunch words**, such as waffles and hollandaise. This is the usual style.
@@ -24,7 +33,7 @@ You can also pick **make-it-brunchy** from the / menu and add your text after it
 
 ## Good to know
 
-BleepLore changes only the text you ask Claude to rewrite. It does not change what you type or what other people write. To swap curse words on screen while you browse, see the BleepLore browser extension: https://brunchlore.com/bleeplore/
+BleepLore gives you clean copies. It does not change messages already on screen, what you type or what other people write. To swap curse words on screen while you browse, see the BleepLore browser extension: https://brunchlore.com/bleeplore/
 
 ## Privacy
 
