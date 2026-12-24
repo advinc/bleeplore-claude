@@ -2,38 +2,34 @@
 
 Swap curse words for something brunchier. Keep it classy; keep it brunchy.
 
-BleepLore is made by BrunchLore. It is free, and it works in two ways, depending on where you use Claude.
+BleepLore is a free add-on made by BrunchLore. Ask Claude for a clean version of any text, and it swaps each curse word for a brunch word and leaves everything else alone. It works in Claude chat, Cowork and Claude Code.
 
-## In Claude Code
+## How to use it
 
-This covers the terminal, the Code tab of the desktop app and the VS Code extension. BleepLore swaps curse words on screen, in your messages and in Claude's replies, as they are drawn.
+Say what you want in your own words, with the text you want cleaned up:
 
-- It changes only what the screen shows. Claude still reads what you typed, and the saved conversation keeps the real words.
-- Code blocks, inline code and web addresses are left alone, so nothing you copy is broken. Stretched-out spellings are caught too. Tool results and the box you type in are not changed either.
-- The swear jar counts the curse words in the prompts you send. Only the number is saved.
+- "Make this brunchy: my toast burned again and I am so mad"
+- "Give me a clean version of this email"
+- "Bleep this with emojis"
 
-Type `/bleeplore status` to see whether it is on. Then try:
+You can also pick **make-it-brunchy** from the / menu and add your text after it.
 
-| Type this | What it does |
-| :- | :- |
-| `/bleeplore on` or `off` | Turns the swaps on or off |
-| `/bleeplore brunch`, `emoji`, `puns`, `verse` or `blur` | Chooses the swap |
-| `/bleeplore lore butter` | Uses words from one of the -Lore apps |
-| `/bleeplore words one; two; three` | Saves your own words, with a semicolon between them |
-| `/bleeplore words clear` | Removes your own words |
-| `/bleeplore verse-safe off` | Also swaps words that appear in scripture |
-| `/bleeplore jar` | Shows your swear jar. Add `empty` to start over |
+## Pick a style
 
-## In Claude chat and Cowork
+- **Brunch words**, such as waffles and hollandaise. This is the usual style.
+- **Food puns**, such as holy guacamole
+- **Emojis**, such as 🥞 and 🧇
+- **Verse**, a short King James verse that fits the mood
+- **Plain**, an ordinary clean word
 
-The `/bleeplore` command and the on-screen swaps work only in Claude Code. In chat, ask instead: "Make this brunchy" or "Give me a clean version of this". Claude rewrites the text you give it.
+## Good to know
 
-To swap curse words on screen on claude.ai and other websites, use the BleepLore browser extension: https://brunchlore.com/bleeplore/
+BleepLore changes only the text you ask Claude to rewrite. It does not change what you type or what other people write. To swap curse words on screen while you browse, see the BleepLore browser extension: https://brunchlore.com/bleeplore/
 
 ## Privacy
 
-BleepLore does not send anything anywhere. Your settings, your own words and the swear jar number are saved in a file on your computer. The word list is English only.
+BleepLore is a set of written instructions for Claude. It does not run any code, save anything or send anything to BrunchLore. Privacy policy: https://brunchlore.com/privacy/#bleeplore
 
 ## Help
 
-If a word is missed or swapped by mistake, write to hello@brunchlore.com. To check whether BleepLore is running, type `/bleeplore status`. Privacy policy: https://brunchlore.com/privacy/#bleeplore
+If a word is missed or swapped by mistake, write to hello@brunchlore.com.
