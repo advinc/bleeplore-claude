@@ -12,7 +12,7 @@ This covers the terminal, the Code tab of the desktop app and the VS Code extens
 - Code blocks, inline code and web addresses are left alone, so nothing you copy is broken. Stretched-out spellings are caught too. Tool results and the box you type in are not changed either.
 - The swear jar counts the curse words in the prompts you send. Only the number is saved.
 
-Type `/bleeplore` to see your settings. Then try:
+Type `/bleeplore status` to see whether it is on. Then try:
 
 | Type this | What it does |
 | :- | :- |
@@ -36,4 +36,4 @@ BleepLore does not send anything anywhere. Your settings, your own words and the
 
 ## Help
 
-If a word is missed or swapped by mistake, write to hello@brunchlore.com. To check whether BleepLore is running, type `/bleeplore`. Privacy policy: https://brunchlore.com/privacy/#bleeplore
+If a word is missed or swapped by mistake, write to hello@brunchlore.com. To check whether BleepLore is running, type `/bleeplore status`. Privacy policy: https://brunchlore.com/privacy/#bleeplore

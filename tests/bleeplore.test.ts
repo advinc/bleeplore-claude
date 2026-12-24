@@ -54,6 +54,8 @@ test('the screen changes, the command and the jar work', async ($, on) => {
   await $.prompt.submit({ text: 'well ' + W, origin: { kind: 'composer' } } as any)
   expect(sent).toBe('well ' + W)
   expect((await run('jar')).text!.includes('1 word.')).toBe(true)
+  expect((await run('jar')).text!.includes('BleepLore is on')).toBe(true)
+  expect((await run('status')).text!.includes('BleepLore is on')).toBe(true)
   expect((await run('puns')).text!.includes('food puns')).toBe(true)
   expect((await run('lore bone')).text!.includes('BoneLore')).toBe(true)
   expect((await run('words One; two ;')).text!.includes('own words: 2')).toBe(true)

@@ -12,6 +12,7 @@ const MODES = {
 const LORES = Object.keys(PACKS).filter(k => !['brunch', 'emoji', 'pun'].includes(k))
 
 const HELP = [
+  '/bleeplore status: see whether it is on',
   '/bleeplore on, or off',
   '/bleeplore brunch, emoji, puns, verse or blur: choose the swap',
   '/bleeplore lore butter: words from a -Lore app (' + LORES.join(', ') + ')',
@@ -42,7 +43,7 @@ async function run($, args) {
   const [first = '', ...others] = args.trim().split(/\s+/)
   const word = first.toLowerCase()
   const rest = args.trim().slice(first.length).trim()
-  if (word === '') return describe(await load($)) + '\n\n' + HELP
+  if (word === '' || word === 'status') return describe(await load($)) + '\n\n' + HELP
   if (word === 'on' || word === 'off') await save($, { on: word === 'on' })
   else if (word in MODES) await save($, { on: true, mode: word === 'puns' ? 'pun' : word })
   else if (word === 'lore' && LORES.includes(rest.toLowerCase())) await save($, { on: true, mode: 'lore', pack: rest.toLowerCase() })
@@ -53,7 +54,7 @@ async function run($, args) {
   } else if (word === 'jar') {
     if (others[0]?.toLowerCase() === 'empty') await $.store.set('jar', 0)
     const jar = (await $.store.get('jar')) ?? 0
-    return '🫙 Swear jar: ' + jar + (jar === 1 ? ' word.' : ' words.') + ' Only the number is saved, never the words.'
+    return '🫙 Swear jar: ' + jar + (jar === 1 ? ' word.' : ' words.') + ' Only the number is saved, never the words.\n' + describe(await load($))
   } else return HELP
   return describe(await load($))
 }
@@ -63,7 +64,7 @@ export function register(on) {
     await $.command.register({
       name: 'bleeplore',
       description: 'Swap curse words on screen for something brunchier',
-      argumentHint: '[on | off | brunch | emoji | puns | verse | blur | lore | words | jar]',
+      argumentHint: '[status | on | off | brunch | emoji | puns | verse | blur | lore | words | jar]',
     })
     return next(e)
   })
